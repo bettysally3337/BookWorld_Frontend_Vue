@@ -56,6 +56,8 @@ defineEmits<{
 <style scoped lang="scss">
 .main-nav {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
   align-items: center;
   justify-content: space-between;
   padding: 1rem 2rem;
@@ -72,6 +74,7 @@ defineEmits<{
 
   .nav-tabs {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     align-items: center;
 
@@ -128,6 +131,25 @@ defineEmits<{
       
       &:hover {
         border-color: var(--accent-color);
+      }
+    }
+  }
+}
+
+@media (max-width: 40rem) {
+  .main-nav {
+    padding: 0.75rem 1rem;
+
+    .nav-tabs {
+      gap: 0.5rem;
+
+      .nav-tab {
+        padding-inline: 0.625rem;
+      }
+
+      .theme-toggle,
+      .lang-selector {
+        margin-left: 0;
       }
     }
   }
